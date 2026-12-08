@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262830"/>
+      <stop offset="0.55" stop-color="#191B21"/>
+      <stop offset="1" stop-color="#0E0F13"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.95" r="0.75">
+      <stop offset="0" stop-color="#FF6B4A" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#FF6B4A" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FF6B4A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB084"/>
+      <stop offset="0.5" stop-color="#FF6B4A"/>
+      <stop offset="1" stop-color="#E33F1E"/>
+    </linearGradient>
+    <linearGradient id="coral-soft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFA57C" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#F2542F" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#glow)"/>
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#sheen)"/>
+  <g transform="translate(256 268) scale(1.0) translate(-256 -268)" fill="none"
+     stroke-linecap="round" stroke-linejoin="round">
+    <!-- 위로 밀어 올리는 두 번째 단 (NEXT) -->
+    <path d="M178 210 L256 132 L334 210" stroke="url(#coral-soft)" stroke-width="40"/>
+    <!-- 현재 세트 (NOW) -->
+    <path d="M148 330 L256 222 L364 330" stroke="url(#coral)" stroke-width="58"/>
+  </g>
+</svg>
